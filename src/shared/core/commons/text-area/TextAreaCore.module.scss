@@ -1,0 +1,118 @@
+.textArea {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  label {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .errorMsg {
+    color: red;
+    font-size: 12px;
+  }
+
+  :global {
+    // ===== TEXTAREA =====
+    textarea.ant-input {
+      width: 100%;
+      padding-left: var(--padding-left, 10px);
+      padding-right: var(--padding-right, 10px);
+      border-radius: var(--border-radius, 8px);
+      border: 1px solid var(--border-color-default);
+      background-color: var(--bg-color-default);
+      color: var(--text-color-default);
+      font-weight: var(--font-weight, 400);
+      transition: all 0.2s ease;
+      resize: vertical;
+
+      &::placeholder {
+        color: var(--placeholder-color-default);
+      }
+
+      // ===== READONLY =====
+      &[readonly]:not(:disabled) {
+        border-color: var(--border-color-readonly);
+        background-color: var(--bg-color-readonly);
+        color: var(--text-color-readonly);
+        cursor: default;
+        resize: none;
+
+        &::placeholder {
+          color: var(--placeholder-color-readonly);
+        }
+      }
+
+      // ===== HOVER =====
+      &:not(:disabled):not([readonly]):hover {
+        border-color: var(--border-color-hover);
+        background-color: var(--bg-color-hover);
+        color: var(--text-color-hover);
+
+        &::placeholder {
+          color: var(--placeholder-color-hover);
+        }
+      }
+
+      // ===== FOCUS =====
+      &:not(:disabled):not([readonly]):focus {
+        border-color: var(--border-color-focus);
+        background-color: var(--bg-color-focus);
+        color: var(--text-color-focus);
+        box-shadow: none;
+        outline: none;
+
+        &::placeholder {
+          color: var(--placeholder-color-focus);
+        }
+      }
+
+      // ===== DISABLED =====
+      &:disabled {
+        border-color: var(--border-color-disabled) !important;
+        background-color: var(--bg-color-disabled) !important;
+        color: var(--text-color-disabled);
+        cursor: not-allowed;
+        resize: none;
+
+        &::placeholder {
+          color: var(--placeholder-color-disabled);
+        }
+      }
+    }
+
+    // ===== SHOW COUNT WRAPPER =====
+    // Khi showCount=true, antd bọc textarea trong .ant-input-textarea-show-count
+    .ant-input-textarea-show-count {
+      width: 100%;
+
+      textarea.ant-input {
+        // inherit toàn bộ styles ở trên
+      }
+
+      // counter badge
+      &::after {
+        color: var(--placeholder-color-default);
+        font-size: 12px;
+      }
+    }
+  }
+}
+
+// ===== ERROR =====
+.error {
+  :global {
+    textarea.ant-input,
+    .ant-input-textarea-show-count textarea.ant-input {
+      border-color: var(--border-color-error) !important;
+      background-color: var(--bg-color-error) !important;
+      color: var(--text-color-error);
+
+      &::placeholder {
+        color: var(--placeholder-color-error);
+      }
+    }
+  }
+}

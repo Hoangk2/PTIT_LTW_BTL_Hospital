@@ -1,0 +1,147 @@
+.inputNumber {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  .errorMsg {
+    color: red;
+    font-size: 12px;
+  }
+
+  :global {
+    // ===== WRAPPER =====
+    .ant-input-number {
+      width: 100%;
+      height: var(--height, 40px);
+      border-radius: var(--border-radius, 8px);
+      border: 1px solid var(--border-color-default);
+      background-color: var(--bg-color-default);
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+
+      // ===== INPUT =====
+      .ant-input-number-input-wrap {
+        height: 100%;
+        display: flex;
+        align-items: center;
+
+        input.ant-input-number-input {
+          height: 100%;
+          padding-left: var(--padding-left, 10px);
+          padding-right: var(--padding-right, 10px);
+          font-weight: var(--font-weight, 400);
+          text-align: var(--text-align, left);
+          color: var(--text-color-default);
+          background: transparent;
+
+          &::placeholder {
+            color: var(--placeholder-color-default);
+          }
+        }
+      }
+
+      // stepper arrows
+      .ant-input-number-handler-wrap {
+        border-radius: 0 var(--border-radius, 8px) var(--border-radius, 8px) 0;
+        background-color: var(--bg-color-default);
+        border-left: 1px solid var(--border-color-default);
+
+        .ant-input-number-handler {
+          border-color: var(--border-color-default);
+          color: var(--placeholder-color-default);
+
+          &:hover {
+            color: var(--text-color-hover);
+          }
+        }
+      }
+
+      // ===== HOVER =====
+      &:not(.ant-input-number-disabled):not(.ant-input-number-status-error):hover {
+        border-color: var(--border-color-hover);
+        background-color: var(--bg-color-hover);
+
+        input.ant-input-number-input {
+          color: var(--text-color-hover);
+
+          &::placeholder {
+            color: var(--placeholder-color-hover);
+          }
+        }
+
+        .ant-input-number-handler-wrap {
+          background-color: var(--bg-color-hover);
+          border-left-color: var(--border-color-hover);
+        }
+      }
+
+      // ===== FOCUS =====
+      &.ant-input-number-focused:not(.ant-input-number-disabled):not(
+          .ant-input-number-status-error
+        ) {
+        border-color: var(--border-color-focus);
+        background-color: var(--bg-color-focus);
+        box-shadow: none;
+
+        input.ant-input-number-input {
+          color: var(--text-color-focus);
+
+          &::placeholder {
+            color: var(--placeholder-color-focus);
+          }
+        }
+
+        .ant-input-number-handler-wrap {
+          background-color: var(--bg-color-focus);
+          border-left-color: var(--border-color-focus);
+        }
+      }
+
+      // ===== DISABLED =====
+      &.ant-input-number-disabled {
+        border-color: var(--border-color-disabled) !important;
+        background-color: var(--bg-color-disabled) !important;
+        cursor: not-allowed;
+
+        input.ant-input-number-input {
+          color: var(--text-color-disabled);
+          cursor: not-allowed;
+
+          &::placeholder {
+            color: var(--placeholder-color-disabled);
+          }
+        }
+
+        .ant-input-number-handler-wrap {
+          background-color: var(--bg-color-disabled);
+          border-left-color: var(--border-color-disabled);
+        }
+      }
+    }
+  }
+}
+
+// ===== ERROR =====
+.error {
+  :global {
+    .ant-input-number {
+      border-color: var(--border-color-error) !important;
+      background-color: var(--bg-color-error) !important;
+
+      input.ant-input-number-input {
+        color: var(--text-color-error);
+
+        &::placeholder {
+          color: var(--placeholder-color-error);
+        }
+      }
+
+      .ant-input-number-handler-wrap {
+        background-color: var(--bg-color-error);
+        border-left-color: var(--border-color-error);
+      }
+    }
+  }
+}

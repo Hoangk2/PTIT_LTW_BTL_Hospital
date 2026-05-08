@@ -1,0 +1,196 @@
+@use "./reset.scss";
+
+:root {
+  --header-bg: url("./assets/images/bg-header-blue.png");
+
+  // Tầng 1 — Primitive Tokens (màu gốc, giá trị thô) ────────────────────────────────
+  --primary-color: #2772ba;
+  --secondary-color: #d8d8d8;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-black-soft: #2c2f32; // text mềm, không quá tương phản
+  --color-gray-100: #f3f4f5; // nền disabled form
+  --color-gray-200: #e8e9ea; // nền default button
+  --color-gray-300: #dcdee0; // border mặc định
+  --color-gray-400: #cdcdcd; // hover default/text button
+  --color-gray-500: #b7b7b7; // pressed default/text button
+  --color-gray-600: #919191; // disabled default/text button
+  --color-gray-700: #8c9198; // placeholder, hover border
+
+  // Tầng 2 — Semantic Tokens (ý nghĩa sử dụng) ───────────────────────────────────────
+  --color-error: #ed1b2f;
+  --border-color: var(--color-gray-300);
+  --icon-color: var(---color-gray-600);
+  --text-color: var(--color-black);
+  --background-color-gray: var(--color-gray-100);
+  --background-color-white: var(--color-white);
+
+  // ── Button — Primary ───────────────────────────────
+  --btn-primary-default-text: var(--color-white);
+  --btn-primary-default-border: var(--primary-color);
+  --btn-primary-default-bg: var(--primary-color);
+  --btn-primary-default-shadow: transparent;
+
+  --btn-primary-hover-text: var(--color-white);
+  --btn-primary-hover-border: var(--primary-color);
+  --btn-primary-hover-bg: var(--primary-color);
+  --btn-primary-hover-shadow: var(--primary-color);
+
+  --btn-primary-pressed-text: var(--color-white);
+  --btn-primary-pressed-border: var(--primary-color);
+  --btn-primary-pressed-bg: var(--primary-color);
+  --btn-primary-pressed-shadow: var(--primary-color);
+
+  --btn-primary-disabled-text: var(--color-black);
+  --btn-primary-disabled-border: var(--color-gray-300);
+  --btn-primary-disabled-bg: var(--color-gray-300);
+  --btn-primary-disabled-shadow: transparent;
+
+  // ── Button — Default ───────────────────────────────
+  --btn-default-default-text: var(--color-black);
+  --btn-default-default-border: var(--color-gray-200);
+  --btn-default-default-bg: var(--color-gray-200);
+  --btn-default-default-shadow: transparent;
+
+  --btn-default-hover-text: var(--color-black);
+  --btn-default-hover-border: var(--color-gray-400);
+  --btn-default-hover-bg: var(--color-gray-400);
+  --btn-default-hover-shadow: var(--color-gray-400);
+
+  --btn-default-pressed-text: var(--color-black);
+  --btn-default-pressed-border: var(--color-gray-500);
+  --btn-default-pressed-bg: var(--color-gray-500);
+  --btn-default-pressed-shadow: var(--color-gray-500);
+
+  --btn-default-disabled-text: var(--color-black);
+  --btn-default-disabled-border: var(--color-gray-600);
+  --btn-default-disabled-bg: var(--color-gray-600);
+  --btn-default-disabled-shadow: transparent;
+
+  // ── Button — Outlined ──────────────────────────────
+  --btn-outlined-default-text: var(--color-black-soft);
+  --btn-outlined-default-border: var(--color-gray-300);
+  --btn-outlined-default-bg: var(--color-white);
+  --btn-outlined-default-shadow: transparent;
+
+  --btn-outlined-hover-text: var(--color-black-soft);
+  --btn-outlined-hover-border: var(--color-gray-700);
+  --btn-outlined-hover-bg: var(--color-white);
+  --btn-outlined-hover-shadow: var(--color-gray-700);
+
+  --btn-outlined-pressed-text: var(--color-black-soft);
+  --btn-outlined-pressed-border: var(--color-black);
+  --btn-outlined-pressed-bg: var(--color-white);
+  --btn-outlined-pressed-shadow: var(--color-black);
+
+  --btn-outlined-disabled-text: var(--color-black-soft);
+  --btn-outlined-disabled-border: var(--color-gray-300);
+  --btn-outlined-disabled-bg: var(--color-gray-300);
+  --btn-outlined-disabled-shadow: transparent;
+
+  // ── Button — Text ──────────────────────────────────
+  --btn-text-default-text: var(--color-black);
+  --btn-text-default-border: transparent;
+  --btn-text-default-bg: transparent;
+  --btn-text-default-shadow: transparent;
+
+  --btn-text-hover-text: var(--color-black);
+  --btn-text-hover-border: var(--color-gray-300);
+  --btn-text-hover-bg: transparent;
+  --btn-text-hover-shadow: transparent;
+
+  --btn-text-pressed-text: var(--color-black);
+  --btn-text-pressed-border: var(--color-gray-500);
+  --btn-text-pressed-bg: transparent;
+  --btn-text-pressed-shadow: transparent;
+
+  --btn-text-disabled-text: var(--color-black);
+  --btn-text-disabled-border: transparent;
+  --btn-text-disabled-bg: transparent;
+  --btn-text-disabled-shadow: transparent;
+
+  // ── Button — Link ──────────────────────────────────
+  --btn-link-default-text: var(--color-black);
+  --btn-link-default-border: transparent;
+  --btn-link-default-bg: transparent;
+  --btn-link-default-shadow: transparent;
+
+  --btn-link-hover-text: var(--color-black);
+  --btn-link-hover-border: var(--color-gray-300);
+  --btn-link-hover-bg: var(--color-gray-300);
+  --btn-link-hover-shadow: transparent;
+
+  --btn-link-pressed-text: var(--color-black);
+  --btn-link-pressed-border: var(--color-gray-500);
+  --btn-link-pressed-bg: var(--color-gray-500);
+  --btn-link-pressed-shadow: transparent;
+
+  --btn-link-disabled-text: var(--color-black);
+  --btn-link-disabled-border: var(--color-gray-600);
+  --btn-link-disabled-bg: var(--color-white);
+  --btn-link-disabled-shadow: transparent;
+
+  // ── Form - Default ───────────────────────────────────────────
+  --form-default-border: var(--color-gray-300);
+  --form-default-text: var(--color-black);
+  --form-default-placeholder: var(--color-gray-700);
+  --form-default-bg: var(--color-white);
+
+  // ── Form - Hover ───────────────────────────────────────────
+  --form-hover-border: var(--color-gray-700);
+  --form-hover-text: var(--color-black);
+  --form-hover-placeholder: var(--color-gray-700);
+  --form-hover-bg: var(--color-white);
+
+  // ── Form - Focus ───────────────────────────────────────────
+  --form-focus-border: var(--primary-color);
+  --form-focus-text: var(--color-black);
+  --form-focus-placeholder: var(--color-gray-700);
+  --form-focus-bg: var(--color-white);
+
+  // ── Form - Error ───────────────────────────────────────────
+  --form-error-border: var(--color-error);
+  --form-error-text: var(--color-black);
+  --form-error-placeholder: var(--color-gray-700);
+  --form-error-bg: var(--color-white);
+
+  // ── Form - Readonly ───────────────────────────────────────────
+  --form-readonly-border: var(--color-gray-300);
+  --form-readonly-text: var(--color-black);
+  --form-readonly-placeholder: var(--color-gray-700);
+  --form-readonly-bg: var(--color-white);
+
+  // ── Form - Disabled ───────────────────────────────────────────
+  --form-disabled-border: var(--color-gray-300);
+  --form-disabled-text: var(--color-gray-700);
+  --form-disabled-placeholder: var(--color-gray-700);
+  --form-disabled-bg: var(--color-gray-100);
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: "Inter", sans-serif !important;
+}
+
+.ant-menu-item-selected {
+  background-color: #aa0b05 !important;
+}
+
+@mixin line-clamp {
+  --line: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  -webkit-line-clamp: var(--line);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  white-space: normal;
+  word-break: break-all;
+}
+
+@for $i from 1 through 100 {
+  .line-clamp-#{$i} {
+    @include line-clamp;
+    --line: #{$i};
+  }
+}

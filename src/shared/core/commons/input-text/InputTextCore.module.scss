@@ -1,0 +1,182 @@
+.inputText {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  &.isAllowClear :global(.ant-input-suffix) {
+    display: flex !important;
+    height: 100%;
+    color: #bfbfbf;
+    cursor: pointer;
+    font-size: 14px;
+  }
+
+  :global {
+    // ===== INPUT WRAPPER =====
+    .ant-input-affix-wrapper {
+      padding-top: 0 !important;
+      padding-bottom: 0 !important;
+      padding-left: var(--padding-left);
+      padding-right: var(--padding-right);
+      height: var(--height, 40px);
+      line-height: var(--line-height, 1.5);
+      border-radius: var(--border-radius, 8px);
+      overflow: hidden;
+      border: 1px solid var(--border-color-default);
+      background-color: var(--bg-color-default);
+      width: 100%;
+      transition: all 0.2s ease;
+
+      display: flex;
+      align-items: center;
+
+      // ===== READONLY =====
+      &:has(input[readonly]:not(:disabled)) {
+        border-color: var(--border-color-readonly);
+        background-color: var(--bg-color-readonly);
+      }
+
+      // ===== HOVER =====
+      &:hover:not(.ant-input-affix-wrapper-disabled):not(.input-error):not(:has(input[readonly])) {
+        border-color: var(--border-color-hover);
+        background-color: var(--bg-color-hover);
+      }
+
+      // ===== FOCUS =====
+      &:focus-within:not(.input-error):not(:has(input[readonly])) {
+        border-color: var(--border-color-focus);
+        background-color: var(--bg-color-focus);
+      }
+
+      // ===== ERROR =====
+      &.input-error {
+        border-color: var(--border-color-error);
+        background-color: var(--bg-color-error);
+      }
+
+      // ===== DISABLED =====
+      &.ant-input-affix-wrapper-disabled {
+        background-color: var(--bg-color-disabled);
+        border-color: var(--border-color-disabled);
+      }
+
+      // ===== INPUT =====
+      input.ant-input {
+        height: 100%;
+        border: none !important;
+        background: transparent !important;
+        color: var(--text-color-default);
+
+        &[readonly]:not(:disabled) {
+          color: var(--text-color-readonly);
+        }
+
+        &:disabled {
+          color: var(--text-color-disabled);
+        }
+
+        &::placeholder {
+          color: var(--placeholder-color-default);
+        }
+
+        &:hover:not(:disabled):not([readonly])::placeholder {
+          color: var(--placeholder-color-hover);
+        }
+
+        &:focus:not(:disabled):not([readonly])::placeholder {
+          color: var(--placeholder-color-focus);
+        }
+
+        &[readonly]:not(:disabled)::placeholder {
+          color: var(--placeholder-color-readonly);
+        }
+
+        &:disabled::placeholder {
+          color: var(--placeholder-color-disabled);
+        }
+      }
+
+      // ===== TEXT COLOR STATE =====
+      &:hover:not(.ant-input-affix-wrapper-disabled):not(.input-error):not(:has(input[readonly]))
+        input {
+        color: var(--text-color-hover);
+      }
+
+      &:focus-within:not(.input-error):not(:has(input[readonly])) input {
+        color: var(--text-color-focus);
+      }
+
+      &.input-error input {
+        color: var(--text-color-error);
+
+        &::placeholder {
+          color: var(--placeholder-color-error);
+        }
+      }
+
+      // ===== SUFFIX (clear button) =====
+      .ant-input-suffix {
+        margin: 0;
+        width: 28px;
+        display: none;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+
+    // ===== INPUT GROUP (addon) =====
+    .ant-input-group {
+      height: var(--height, 40px);
+
+      .ant-input-affix-wrapper {
+        border-radius: 8px 0 0 8px;
+      }
+
+      .ant-input-group-addon {
+        border: 1px solid var(--border-color-default);
+        border-left: none;
+        border-radius: 0 8px 8px 0;
+        background-color: var(--bg-color-default);
+      }
+
+      // ===== HOVER =====
+      &:hover:not(.input-error):not(:has(input[readonly])) {
+        .ant-input-affix-wrapper,
+        .ant-input-group-addon {
+          border-color: var(--border-color-hover);
+          background-color: var(--bg-color-hover);
+        }
+      }
+
+      // ===== FOCUS =====
+      &:has(.ant-input-affix-wrapper:focus-within):not(.input-error):not(:has(input[readonly])) {
+        .ant-input-group-addon {
+          border-color: var(--border-color-focus);
+          background-color: var(--bg-color-focus);
+        }
+      }
+
+      // ===== ERROR =====
+      &.input-error {
+        .ant-input-affix-wrapper,
+        .ant-input-group-addon {
+          border-color: var(--border-color-error);
+          background-color: var(--bg-color-error);
+        }
+      }
+
+      // ===== DISABLED =====
+      &:has(.ant-input-disabled) {
+        .ant-input-affix-wrapper,
+        .ant-input-group-addon {
+          border-color: var(--border-color-disabled);
+          background-color: var(--bg-color-disabled);
+        }
+
+        input {
+          color: var(--text-color-disabled);
+        }
+      }
+    }
+  }
+}

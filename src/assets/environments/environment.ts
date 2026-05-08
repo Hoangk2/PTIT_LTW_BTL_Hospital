@@ -1,0 +1,5 @@
+export const environmentDev = {
+  apiUrl: import.meta.env.VITE_API_URL || "https://ptit-thietkeweb-btl.onrender.com",
+  enableTimingLog: false,
+  JWT: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OTdjMjgyODBhN2YyNTRlODZjOWMyMWUiLCJlbWFpbCI6InRlc3RAZ21haWwuY29tIiwib3JnYW5pemF0aW9uSWQiOiI2OGU3NTdkYmNkNzVmMjFjYTRlOTEzOGMiLCJlbnZpcm9ubWVudElkIjoiNjhlNzU3ZGJjZDc1ZjIxY2E0ZTkxMzkzIiwic3Vic2NyaWJlcklkIjoidGVzdCIsImlhdCI6MTc3Mzk5MDU1MSwiZXhwIjoxNzc1Mjg2NTUxLCJhdWQiOiJ3aWRnZXRfdXNlciIsImlzcyI6Im5vdnVfYXBpIn0.DtenyIP-3sYCClOOzj1AwdIh17DIvUxhbmDiNEni3D8",
+};

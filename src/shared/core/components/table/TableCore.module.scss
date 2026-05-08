@@ -1,0 +1,27 @@
+.coreTable {
+  :global {
+    .ant-table-content {
+      border: 2px solid rgb(209, 209, 209);
+      border-radius: 8px;
+
+      table {
+        thead {
+          tr {
+            th {
+              vertical-align: middle;
+            }
+          }
+        }
+
+        tbody {
+          tr {
+            td {
+              border-bottom: 2px solid rgb(209, 209, 209) !important;
+              vertical-align: middle;
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,812 @@
+@mixin icon($url) {
+  mask: url($url) no-repeat center;
+  mask-size: contain;
+  background-color: currentColor;
+}
+
+@mixin icon-colored($url) {
+  background-image: url($url);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+.icon {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+
+  &-setting {
+    @include icon("../icons/setting.svg");
+  }
+
+  &-icon-edit {
+    @include icon("../icons/icon-edit.svg");
+  }
+
+  &-repo-list {
+    @include icon("../icons/tree-folder.svg");
+  }
+
+  &-home {
+    @include icon("../icons/home.svg");
+  }
+
+  &-icon-1 {
+    @include icon("../icons/icon-1.svg");
+  }
+
+  &-toggle {
+    @include icon("../icons/toggle.svg");
+  }
+
+  &-navigate {
+    @include icon("../icons/navigate.svg");
+  }
+
+  &-recover {
+    @include icon("../icons/recover-btn.svg");
+  }
+
+  &-advanced-filter {
+    @include icon("../icons/advanced-filter.svg");
+  }
+
+  &-export {
+    @include icon("../icons/export.svg");
+  }
+
+  &-addOutline {
+    @include icon("../icons/addOutline.svg");
+  }
+
+  &-search {
+    @include icon("../icons/search.svg");
+  }
+
+  &-reload {
+    @include icon("../icons/reload.svg");
+  }
+
+  &-delete {
+    @include icon("../icons/delete.svg");
+  }
+
+  &-trash-delete {
+    @include icon("../icons/trash-delete.svg");
+  }
+
+  &-user {
+    @include icon("../icons/user.svg");
+  }
+
+  &-copy {
+    @include icon("../icons/copy.svg");
+  }
+
+  &-people {
+    @include icon("../icons/people.svg");
+  }
+
+  &-mobilization {
+    @include icon("../icons/mobilization.svg");
+  }
+  &-union-org {
+    @include icon("../icons/union-org.svg");
+  }
+  &-union-benefits {
+    @include icon("../icons/youth-union-benefits.svg");
+  }
+  &-union-judge {
+    @include icon("../icons/judge.svg");
+  }
+  &-union-initiative {
+    @include icon("../icons/initiative.svg");
+  }
+  &-propa-equipment {
+    @include icon("../icons/propa-equipment.svg");
+  }
+  &-repository {
+    @include icon("../icons/repository.svg");
+  }
+  &-share {
+    @include icon("../icons/share.svg");
+  }
+  &-move {
+    @include icon("../icons/move.svg");
+  }
+  &-download {
+    @include icon("../icons/download-file.svg");
+  }
+  &-download-table {
+    @include icon("../icons/download-table.svg");
+  }
+  &-reload1 {
+    @include icon("../icons/reload1.svg");
+  }
+
+  &-more {
+    @include icon("../icons/more.svg");
+  }
+
+  &-more1 {
+    @include icon("../icons/more1.svg");
+  }
+
+  &-printer {
+    @include icon("../icons/printer.svg");
+  }
+
+  &-trash {
+    @include icon("../icons/trash.svg");
+  }
+
+  &-circle-plus {
+    @include icon("../icons/circle-plus.svg");
+  }
+
+  &-circle-close {
+    @include icon("../icons/circle-close.svg");
+  }
+
+  &-search-normal {
+    @include icon("../icons/search-normal.svg");
+  }
+
+  &-tree-click {
+    @include icon("../icons/tree-click.svg");
+  }
+
+  &-user-octagon {
+    @include icon("../icons/user-octagon.svg");
+  }
+
+  &-document-upload {
+    @include icon("../icons/document-upload.svg");
+  }
+
+  &-add {
+    @include icon("../icons/add.svg");
+  }
+
+  &-setting-col {
+    @include icon("../icons/setting-col.svg");
+  }
+
+  &-setting-col-width {
+    @include icon("../icons/setting-col-width.svg");
+  }
+
+  &-medium-col-width {
+    @include icon("../icons/medium-col-width.svg");
+  }
+
+  &-large-col-width {
+    @include icon("../icons/large-col-width.svg");
+  }
+
+  &-noData-table {
+    @include icon("../icons/noData-table.svg");
+  }
+
+  &-download-2 {
+    @include icon("../icons/download-2.svg");
+  }
+
+  &-refresh {
+    @include icon("../icons/refresh-left-square.svg");
+  }
+
+  &-upload-cloud {
+    @include icon("../icons/upload-cloud.svg");
+    width: 32px;
+    height: 32px;
+  }
+
+  &-tree {
+    @include icon("../icons/tree.svg");
+  }
+
+  &-import {
+    @include icon("../icons/import.svg");
+  }
+
+  &-import-2 {
+    @include icon("../icons/import2.svg");
+  }
+
+  &-edit-2 {
+    @include icon("../icons/edit-2.svg");
+  }
+
+  &-cancel-btn {
+    @include icon("../icons/cancel-btn-icon.svg");
+  }
+
+  &-tree-map {
+    @include icon("../icons/tree-map.svg");
+  }
+
+  &-arrow-down {
+    @include icon("../icons/arrow-down.svg");
+  }
+
+  &-arrow-up {
+    @include icon("../icons/arrow-up.svg");
+  }
+
+  &-arrow-left {
+    @include icon("../icons/arrow-left.svg");
+  }
+
+  &-edit-pencil {
+    @include icon("../icons/edit-pencil.svg");
+  }
+
+  &-calendar {
+    @include icon("../icons/calendar.svg");
+  }
+
+  &-create-order {
+    @include icon("../icons/create-order.svg");
+  }
+
+  &-user-add {
+    @include icon("../icons/user-add.svg");
+  }
+
+  &-directbox-receive {
+    @include icon("../icons/directbox-receive.svg");
+  }
+
+  &-document {
+    @include icon("../icons/document.svg");
+  }
+
+  &-document-text {
+    @include icon("../icons/document-text.svg");
+  }
+
+  &-video-add {
+    @include icon("../icons/video-add.svg");
+  }
+
+  &-document-previous {
+    @include icon("../icons/document-previous.svg");
+  }
+
+  &-document-download {
+    @include icon("../icons/document-download.svg");
+  }
+
+  &-list-view {
+    @include icon("../icons/list-view.svg");
+  }
+
+  &-box {
+    @include icon("../icons/box.svg");
+  }
+
+  &-user-round {
+    @include icon("../icons/user-round.svg");
+  }
+
+  &-user-edit {
+    @include icon("../icons/user-edit.svg");
+  }
+
+  &-arrow-narrow-up-right {
+    @include icon("../icons/arrow-narrow-up-right.svg");
+  }
+
+  &-check-success {
+    @include icon("../icons/check-success.svg");
+  }
+
+  &-cross-fail {
+    @include icon("../icons/cross-fail.svg");
+  }
+
+  &-arrow-link {
+    @include icon("../icons/arrow-link.svg");
+  }
+
+  &-tag-2 {
+    @include icon("../icons/tag-2.svg");
+  }
+
+  &-success-outline {
+    @include icon("../icons/success-outline.svg");
+  }
+
+  &-user-shield {
+    @include icon("../icons/user-shield.svg");
+  }
+
+  &-add-file {
+    @include icon("../icons/add-file.svg");
+  }
+
+  &-check-circle {
+    @include icon("../icons/check-circle.svg");
+  }
+
+  &-multi-user {
+    @include icon("../icons/multi-user.svg");
+  }
+
+  &-undo {
+    @include icon("../icons/undo.svg");
+  }
+
+  &-error {
+    @include icon("../icons/error.svg");
+  }
+
+  &-category-menu {
+    @include icon("../icons/category-menu.svg");
+  }
+
+  &-category-menu-2 {
+    @include icon("../icons/category-menu-2.svg");
+  }
+
+  &-flow {
+    @include icon("../icons/flow.svg");
+  }
+
+  &-timer {
+    @include icon("../icons/timer.svg");
+  }
+
+  &-pdf {
+    @include icon("../icons/icon-pdf.svg");
+  }
+
+  &-xls {
+    @include icon("../icons/icon-xls.svg");
+  }
+
+  &-xlsx {
+    @include icon("../icons/icon-xlsx.svg");
+  }
+
+  &-docx {
+    @include icon("../icons/icon-docx.svg");
+  }
+
+  &-shield-tick {
+    @include icon("../icons/shield-tick.svg");
+  }
+
+  &-warning-v2 {
+    @include icon("../icons/warning_v2.svg");
+  }
+
+  &-info-v2 {
+    @include icon("../icons/info-v2.svg");
+  }
+
+  &-error-v2 {
+    @include icon("../icons/error_v2.svg");
+  }
+
+  &-monitor {
+    @include icon("../icons/monitor.svg");
+  }
+
+  &-tool-02 {
+    @include icon("../icons/tool-02.svg");
+  }
+  &-maximize-4 {
+    @include icon("../icons/maximize-4.svg");
+  }
+  &-eye {
+    @include icon("../icons/eye.svg");
+  }
+  &-don-vi {
+    @include icon("../icons/don_vi.svg");
+  }
+  &-clipboard-tick {
+    @include icon("../icons/clipboard-tick.svg");
+  }
+  &-people-2 {
+    @include icon("../icons/people-2.svg");
+  }
+  &-send-2 {
+    @include icon("../icons/send-2.svg");
+  }
+  &-chart-square {
+    @include icon("../icons/chart-square.svg");
+  }
+  &-directbox-receive-fill {
+    @include icon("../icons/directbox-receive-fill.svg");
+  }
+  &-card-tick {
+    @include icon("../icons/card-tick.svg");
+  }
+  &-card-edit {
+    @include icon("../icons/card-edit.svg");
+  }
+  &-archive-fill {
+    @include icon("../icons/archive-fill.svg");
+  }
+  &-arrow-right {
+    @include icon("../icons/arrow-right.svg");
+  }
+  &-check-icon {
+    @include icon("../icons/check-icon.svg");
+  }
+  &-comprehensive-plan {
+    @include icon("../icons/comprehensive-plan.svg");
+  }
+  &-conclusion {
+    @include icon("../icons/icon-conclusion.svg");
+  }
+  &-follow-remediation {
+    @include icon("../icons/icon-follow-remediation.svg");
+  }
+  &-investigation {
+    @include icon("../icons/icon-investigation.svg");
+  }
+  &-assign-doc {
+    @include icon("../icons/icon-assign-doc.svg");
+  }
+
+  &-task-square {
+    @include icon("../icons/task-square.svg");
+  }
+
+  &-tabler-search-color {
+    @include icon-colored("../icons/tabler_search.svg");
+  }
+
+  &-tabler-search-icon {
+    @include icon("../icons/tabler_search.svg");
+  }
+
+  &-info-circle {
+    @include icon("../icons/info-circle.svg");
+  }
+  &-home-v2 {
+    @include icon("../icons/home-v2.svg");
+  }
+  &-mail {
+    @include icon("../icons/mail.svg");
+  }
+  &-receipt-edit {
+    @include icon("../icons/receipt-edit.svg");
+  }
+  &-bubble {
+    @include icon("../icons/bubble.svg");
+  }
+  &-info-solid {
+    @include icon("../icons/info-solid.svg");
+  }
+  &-hammer {
+    @include icon("../icons/hammer.svg");
+  }
+  &-bell {
+    @include icon("../icons/bell.svg");
+  }
+  &-three-bars {
+    @include icon("../icons/three-bars.svg");
+  }
+  &-rank {
+    @include icon("../icons/rank.svg");
+  }
+  &-rank-2 {
+    @include icon("../icons/rank-2.svg");
+  }
+  &-sharingan {
+    @include icon("../icons/sharingan.svg");
+  }
+  &-right {
+    @include icon("../icons/right.svg");
+  }
+  &-pine-tree {
+    @include icon("../icons/pine-tree.svg");
+  }
+  &-hexagon-clock {
+    @include icon("../icons/hexagon-clock.svg");
+  }
+  &-tele {
+    @include icon("../icons/tele.svg");
+  }
+  &-dot-center-circle {
+    @include icon("../icons/dot-center-circle.svg");
+  }
+  &-tele-circle {
+    @include icon("../icons/tele-circle.svg");
+  }
+  &-paw {
+    @include icon("../icons/paw.svg");
+  }
+  &-house-with-shield {
+    @include icon("../icons/house-with-shield.svg");
+  }
+  &-harry-potter-scar {
+    @include icon("../icons/harry-potter-scar.svg");
+  }
+  &-linked {
+    @include icon("../icons/linked.svg");
+  }
+  &-two-dot-in-circle {
+    @include icon("../icons/two-dot-in-circle.svg");
+  }
+  &-spinning-circle {
+    @include icon("../icons/spinning-circle.svg");
+  }
+  &-dumbbell {
+    @include icon("../icons/dumbbell.svg");
+  }
+  &-wifi {
+    @include icon("../icons/wifi.svg");
+  }
+  &-underline-circle {
+    @include icon("../icons/underline-circle.svg");
+  }
+  &-file {
+    @include icon("../icons/file.svg");
+  }
+  &-arrow-left-right {
+    @include icon("../icons/arrow-left-right.svg");
+  }
+  &-plane {
+    @include icon("../icons/plane.svg");
+  }
+  &-chain {
+    @include icon("../icons/chain.svg");
+  }
+  &-snow-white-fruit {
+    @include icon("../icons/snow-white-fruit.svg");
+  }
+  &-arrow-folk {
+    @include icon("../icons/arrow-folk.svg");
+  }
+  &-unknow-2 {
+    @include icon("../icons/unknow-2.svg");
+  }
+  &-id-card {
+    @include icon("../icons/id-card.svg");
+  }
+  &-phone-ringing {
+    @include icon("../icons/phone-ringing.svg");
+  }
+  &-bounded-file {
+    @include icon("../icons/bounded-file.svg");
+  }
+  &-trash-open {
+    @include icon("../icons/trash-open.svg");
+  }
+  &-cloud {
+    @include icon("../icons/cloud.svg");
+  }
+  &-bulb {
+    @include icon("../icons/bulb.svg");
+  }
+  &-lock {
+    @include icon("../icons/icon-lock.svg");
+  }
+  &-logout {
+    @include icon("../icons/icon-logout.svg");
+  }
+  &-camera {
+    @include icon("../icons/icon-camera.svg");
+  }
+  &-note {
+    @include icon("../icons/note.svg");
+  }
+  &-tick-circle {
+    @include icon("../icons/tick-circle.svg");
+  }
+  &-tree-manage {
+    @include icon("../icons/tree-manage.svg");
+  }
+  &-notification {
+    @include icon("../icons/notification.svg");
+  }
+  &-helpCircle {
+    @include icon("../icons/help-circle.svg");
+  }
+  &-user-pencil {
+    @include icon("../icons/user-pencil.svg");
+  }
+  &-clock-outline-black {
+    @include icon("../icons/clock-outline-black.svg");
+  }
+  &-tick-square {
+    @include icon("../icons/tick-square.svg");
+  }
+  &-danger-triangle-yellow {
+    @include icon("../icons/danger-triangle-yellow.svg");
+  }
+  &-danger-triangle-red {
+    @include icon("../icons/danger-triangle-red.svg");
+  }
+  &-snake {
+    @include icon("../icons/snake.svg");
+  }
+  &-check-circle-filled {
+    @include icon("../icons/check-circle-filled.svg");
+  }
+  &-user-group {
+    @include icon("../icons/user-group.svg");
+  }
+  &-danger-triangle-yellow {
+    @include icon("../icons/danger-triangle-yellow.svg");
+  }
+  &-danger-triangle-red {
+    @include icon("../icons/danger-triangle-red.svg");
+  }
+  &-snake {
+    @include icon("../icons/snake.svg");
+  }
+  &-clipboard-close {
+    @include icon("../icons/clipboard-close.svg");
+  }
+  &-x-circle {
+    @include icon("../icons/x-circle.svg");
+  }
+  &-repeat {
+    @include icon("../icons/repeat.svg");
+  }
+  &-hexagon-dot {
+    @include icon("../icons/hexagon-dot.svg");
+  }
+  &-more {
+    @include icon("../icons/more.svg");
+  }
+
+  &-export-file {
+    @include icon("../icons/export-file.svg");
+  }
+
+  &-receipt-search {
+    @include icon("../icons/receipt-search.svg");
+  }
+  &-box-time {
+    @include icon("../icons/box-time.svg");
+  }
+  &-x-close {
+    @include icon("../icons/x-close.svg");
+  }
+  &-archive-tick {
+    @include icon("../icons/archive-tick.svg");
+  }
+  &-book {
+    @include icon("../icons/book.svg");
+  }
+  &-book-2 {
+    @include icon("../icons/book-2.svg");
+  }
+  &-icon-add {
+    @include icon("../icons/icon-add.svg");
+  }
+  &-double-arrow {
+    @include icon("../icons/double-arrow.svg");
+  }
+  &-flag {
+    @include icon("../icons/flag.svg");
+  }
+  &-star {
+    @include icon("../icons/star.svg");
+  }
+  &-clipboard-export {
+    @include icon("../icons/clipboard-export.svg");
+  }
+  &-menu-board {
+    @include icon("../icons/menu-board.svg");
+  }
+  &-presention-chart {
+    @include icon("../icons/presention-chart.svg");
+  }
+  &-shield-tick {
+    @include icon("../icons/shield-tick.svg");
+  }
+  &-shield-search {
+    @include icon("../icons/shield-search.svg");
+  }
+  &-buildings {
+    @include icon("../icons/buildings.svg");
+  }
+  &-shield-tick-bold {
+    @include icon("../icons/shield-tick-bold.svg");
+  }
+  &-document-forward {
+    @include icon("../icons/document-forward.svg");
+  }
+  &-like-shapes {
+    @include icon("../icons/like-shapes.svg");
+  }
+  &-cup {
+    @include icon("../icons/cup.svg");
+  }
+  &-close-circle {
+    @include icon("../icons/close-circle.svg");
+  }
+  &-tab-home {
+    @include icon("../icons/tab-home.svg");
+  }
+  &-tab-application {
+    @include icon("../icons/tab-application.svg");
+  }
+  &-tab-setting {
+    @include icon("../icons/tab-setting.svg");
+  }
+  &-toggle-off-circle {
+    @include icon(("../icons/toggle-off-circle.svg"));
+  }
+  &-merge-1 {
+    @include icon(("../icons/merge-1.svg"));
+  }
+  &-accept-report {
+    @include icon("../icons/accept-report.svg");
+  }
+  &-frequently-asked-question {
+    @include icon("../icons/frequently-asked-question.svg");
+  }
+  &-phone {
+    @include icon("../icons/phone.svg");
+  }
+  &-link {
+    @include icon("../icons/link.svg");
+  }
+  &-award {
+    @include icon("../icons/award.svg");
+  }
+  &-stack {
+    @include icon("../icons/stack.svg");
+  }
+  &-folder {
+    @include icon("../icons/folder.svg");
+  }
+  &-folder-connection {
+    @include icon("../icons/folder-connection.svg");
+  }
+  &-folder-open {
+    @include icon("../icons/folder-open.svg");
+  }
+  &-close-icon-upload {
+    @include icon("../icons/close-icon-upload.svg");
+  }
+  &-message-text {
+    @include icon("../icons/message-text.svg");
+  }
+  &-widget {
+    @include icon("../icons/widget1.svg");
+  }
+  &-widget-no-bg {
+    @include icon("../icons/widget-no-bg.svg");
+  }
+  &-pin {
+    @include icon("../icons/pin.svg");
+  }
+  &-unpin {
+    @include icon("../icons/unpin.svg");
+  }
+  &-select-dropdown {
+    @include icon("../icons/select-dropdown.svg");
+  }
+  &-tick {
+    @include icon("../icons/tick.svg");
+  }
+  &-medal-star {
+    @include icon("../icons/medal-star.svg");
+  }
+  &-message {
+    @include icon("../icons/message.svg");
+  }
+  &-calendar-edit {
+    @include icon("../icons/calendar-edit.svg");
+  }
+  &-calendar-remove {
+    @include icon("../icons/calendar-remove.svg");
+  }
+  &-chevron-down {
+    @include icon("../icons/arrow-tree-select.svg");
+  }
+  &-onboarding-lamp {
+    @include icon("../icons/onboarding-lamp.svg");
+  }
+}

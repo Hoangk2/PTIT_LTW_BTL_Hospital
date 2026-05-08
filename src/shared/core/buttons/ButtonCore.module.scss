@@ -1,0 +1,46 @@
+.button {
+  padding: 0 !important;
+  height: var(--height) !important;
+  min-width: var(--height) !important;
+  border-radius: var(--border-radius) !important;
+  border-color: var(--button-border-default) !important;
+  background-color: var(--button-bg-default) !important;
+  color: var(--button-text-default) !important;
+  transition: all 0.2s ease-in-out !important;
+  padding-right: var(--padding-right) !important;
+  padding-left: var(--padding-left) !important;
+  box-shadow: 0 1px 3px var(--box-shadow-default) !important;
+  font-weight: var(--font-weight) !important;
+  outline: none !important;
+
+  &:hover:not(:disabled),
+  &:focus-visible:not(:disabled),
+  &:focus:not(:disabled) {
+    color: var(--button-text-hover) !important;
+    background-color: var(--button-bg-hover) !important;
+    border-color: var(--button-border-hover) !important;
+    box-shadow: 0 1px 3px var(--box-shadow-hover) !important;
+  }
+
+  &:active:not(:disabled) {
+    color: var(--button-text-pressed) !important;
+    border-color: var(--button-border-pressed) !important;
+    background-color: var(--button-bg-pressed) !important;
+    box-shadow: 0 1px 3px var(--box-shadow-pressed) !important;
+  }
+
+  &:disabled {
+    color: var(--button-text-disabled) !important;
+    background-color: var(--button-bg-disabled) !important;
+    border-color: var(--button-border-disabled) !important;
+    cursor: not-allowed;
+    opacity: 0.6;
+    box-shadow: 0 1px 3px var(--box-shadow-disabled) !important;
+  }
+
+  & > *,
+  & > * > * {
+    color: inherit !important;
+    fill: currentColor;
+  }
+}

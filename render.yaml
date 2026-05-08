@@ -1,0 +1,27 @@
+services:
+  # JSON Server backend
+  - type: web
+    name: ehospital-api
+    runtime: node
+    buildCommand: npm install
+    startCommand: node json-server.cjs
+    envVars:
+      - key: PORT
+        value: 3001
+
+  # Vite React frontend
+  - type: web
+    name: ehospital-frontend
+    runtime: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
+    envVars:
+      - key: VITE_API_URL
+        fromService:
+          name: ehospital-api
+          type: web
+          property: hostport
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

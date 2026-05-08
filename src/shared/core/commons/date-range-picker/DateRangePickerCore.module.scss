@@ -1,0 +1,132 @@
+.dateRangePicker {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  .errorMsg {
+    color: red;
+    font-size: 12px;
+  }
+
+  :global {
+    // ===== RANGE PICKER WRAPPER =====
+    .ant-picker {
+      width: 100%;
+      height: var(--height, 40px);
+      padding-left: var(--padding-left, 10px);
+      padding-right: var(--padding-right, 10px);
+      border-radius: var(--border-radius, 8px);
+      border: 1px solid var(--border-color-default);
+      background-color: var(--bg-color-default);
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+
+      // input text
+      .ant-picker-input > input {
+        color: var(--text-color-default);
+
+        &::placeholder {
+          color: var(--placeholder-color-default);
+        }
+      }
+
+      // separator icon (↔)
+      .ant-picker-range-separator {
+        color: var(--text-color-default);
+      }
+
+      // suffix icon (calendar)
+      .ant-picker-suffix {
+        color: var(--placeholder-color-default);
+      }
+
+      // ===== HOVER =====
+      &:not(.ant-picker-disabled):not(.ant-picker-status-error):hover {
+        border-color: var(--border-color-hover);
+        background-color: var(--bg-color-hover);
+
+        .ant-picker-input > input {
+          color: var(--text-color-hover);
+
+          &::placeholder {
+            color: var(--placeholder-color-hover);
+          }
+        }
+
+        .ant-picker-range-separator,
+        .ant-picker-suffix {
+          color: var(--text-color-hover);
+        }
+      }
+
+      // ===== FOCUS / ACTIVE =====
+      &.ant-picker-focused:not(.ant-picker-disabled):not(.ant-picker-status-error) {
+        border-color: var(--border-color-focus);
+        background-color: var(--bg-color-focus);
+        box-shadow: none; // tắt glow mặc định antd
+
+        .ant-picker-input > input {
+          color: var(--text-color-focus);
+
+          &::placeholder {
+            color: var(--placeholder-color-focus);
+          }
+        }
+
+        .ant-picker-range-separator,
+        .ant-picker-suffix {
+          color: var(--text-color-focus);
+        }
+      }
+
+      // ===== DISABLED =====
+      &.ant-picker-disabled {
+        border-color: var(--border-color-disabled) !important;
+        background-color: var(--bg-color-disabled) !important;
+        cursor: not-allowed;
+
+        .ant-picker-input > input {
+          color: var(--text-color-disabled);
+
+          &::placeholder {
+            color: var(--placeholder-color-disabled);
+          }
+        }
+
+        .ant-picker-range-separator,
+        .ant-picker-suffix {
+          color: var(--text-color-disabled);
+        }
+      }
+
+      // ===== ACTIVE BAR (dòng gạch dưới active panel) =====
+      .ant-picker-active-bar {
+        background-color: var(--border-color-focus);
+      }
+    }
+  }
+}
+
+// ===== ERROR — class driven từ wrapper =====
+.error {
+  :global {
+    .ant-picker {
+      border-color: var(--border-color-error) !important;
+      background-color: var(--bg-color-error) !important;
+
+      .ant-picker-input > input {
+        color: var(--text-color-error);
+
+        &::placeholder {
+          color: var(--placeholder-color-error);
+        }
+      }
+
+      .ant-picker-range-separator,
+      .ant-picker-suffix {
+        color: var(--text-color-error);
+      }
+    }
+  }
+}

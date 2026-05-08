@@ -1,0 +1,113 @@
+.combobox {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  .errorMsg {
+    color: red;
+    font-size: 12px;
+  }
+
+  :global {
+    // ===== SELECT SELECTOR (single & multiple) =====
+    .ant-select {
+      font-size: var(--font-size, 14px);
+
+      // ===== SELECTOR WRAPPER =====
+      .ant-select-selector {
+        height: var(--height, 40px) !important;
+        padding-left: var(--padding-left, 10px) !important;
+        padding-right: var(--padding-right, 10px) !important;
+        border-radius: var(--border-radius, 8px) !important;
+        border: 1px solid var(--border-color-default) !important;
+        background-color: var(--bg-color-default) !important;
+        transition: all 0.2s ease;
+        display: flex;
+        align-items: center;
+
+        // selected text
+        .ant-select-selection-item,
+        .ant-select-selection-search-input {
+          color: var(--text-color-default);
+          line-height: var(--height, 40px) !important;
+        }
+
+        // placeholder
+        .ant-select-selection-placeholder {
+          color: var(--placeholder-color-default);
+          line-height: var(--height, 40px) !important;
+        }
+      }
+
+      // ===== HOVER =====
+      &:not(.ant-select-disabled):not(.ant-select-status-error):hover {
+        .ant-select-selector {
+          border-color: var(--border-color-hover) !important;
+          background-color: var(--bg-color-hover) !important;
+
+          .ant-select-selection-item {
+            color: var(--text-color-hover);
+          }
+
+          .ant-select-selection-placeholder {
+            color: var(--placeholder-color-hover);
+          }
+        }
+      }
+
+      // ===== FOCUS / OPEN =====
+      &.ant-select-focused:not(.ant-select-disabled):not(.ant-select-status-error) {
+        .ant-select-selector {
+          border-color: var(--border-color-focus) !important;
+          background-color: var(--bg-color-focus) !important;
+          box-shadow: none !important; // bỏ glow mặc định của antd
+
+          .ant-select-selection-item {
+            color: var(--text-color-focus);
+          }
+
+          .ant-select-selection-placeholder {
+            color: var(--placeholder-color-focus);
+          }
+        }
+      }
+
+      // ===== DISABLED =====
+      &.ant-select-disabled {
+        .ant-select-selector {
+          border-color: var(--border-color-disabled) !important;
+          background-color: var(--bg-color-disabled) !important;
+          cursor: not-allowed;
+
+          .ant-select-selection-item {
+            color: var(--text-color-disabled);
+          }
+
+          .ant-select-selection-placeholder {
+            color: var(--placeholder-color-disabled);
+          }
+        }
+      }
+    }
+
+    // ===== ERROR — driven by .error class trên wrapper =====
+  }
+}
+
+// Error state — dùng :global để đánh trúng ant-select bên trong
+.error {
+  :global {
+    .ant-select-selector {
+      border-color: var(--border-color-error) !important;
+      background-color: var(--bg-color-error) !important;
+
+      .ant-select-selection-item {
+        color: var(--text-color-error);
+      }
+
+      .ant-select-selection-placeholder {
+        color: var(--placeholder-color-error);
+      }
+    }
+  }
+}
